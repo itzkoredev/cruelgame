@@ -1,0 +1,20 @@
+{
+  "name": "cruel",
+  "version": "0.1.0",
+  "description": "Cruel - Top-down cyberpunk boss rush combat game with realistic sword physics",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "phaser": "^3.80.1"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0"
+  },
+  "keywords": ["game", "phaser", "boss-rush", "cyberpunk", "combat"],
+  "author": "",
+  "license": "MIT"
+}
